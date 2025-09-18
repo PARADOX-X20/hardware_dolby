@@ -159,6 +159,6 @@ PRODUCT_PACKAGES += \
     c2.dolby.store \
     libdolbyottcameracontrol \
     libdolbyvision \
-    c2_manifest_vendor.xml \
+    c2_manifest_vendor_dolby.xml \
     dolbycodec2 \
 
